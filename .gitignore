@@ -1,4 +1,5 @@
 target
+build
 .snfoundry_cache/
 snfoundry_trace/
 coverage/
