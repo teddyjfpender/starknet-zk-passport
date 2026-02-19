@@ -52,7 +52,7 @@ use zk_passport_starknet::outer_count_13::honk_verifier::{
 //   mv tests/calldata.txt tests/outer_count_N_calldata.txt
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_4() {
     let class_hash = *declare("OuterCount4Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher4 { class_hash };
@@ -62,7 +62,7 @@ fn test_verify_outer_count_4() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_5() {
     let class_hash = *declare("OuterCount5Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher5 { class_hash };
@@ -72,7 +72,7 @@ fn test_verify_outer_count_5() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_6() {
     let class_hash = *declare("OuterCount6Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher6 { class_hash };
@@ -82,7 +82,7 @@ fn test_verify_outer_count_6() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_7() {
     let class_hash = *declare("OuterCount7Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher7 { class_hash };
@@ -92,7 +92,7 @@ fn test_verify_outer_count_7() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_8() {
     let class_hash = *declare("OuterCount8Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher8 { class_hash };
@@ -102,7 +102,7 @@ fn test_verify_outer_count_8() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_9() {
     let class_hash = *declare("OuterCount9Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher9 { class_hash };
@@ -112,7 +112,7 @@ fn test_verify_outer_count_9() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_10() {
     let class_hash = *declare("OuterCount10Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher10 { class_hash };
@@ -122,7 +122,7 @@ fn test_verify_outer_count_10() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_11() {
     let class_hash = *declare("OuterCount11Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher11 { class_hash };
@@ -132,7 +132,7 @@ fn test_verify_outer_count_11() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_12() {
     let class_hash = *declare("OuterCount12Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher12 { class_hash };
@@ -142,7 +142,7 @@ fn test_verify_outer_count_12() {
 }
 
 #[test]
-#[fork(url: "https://api.cartridge.gg/x/starknet/mainnet", block_tag: latest)]
+#[fork(url: "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY", block_number: 6900000)]
 fn test_verify_outer_count_13() {
     let class_hash = *declare("OuterCount13Verifier").unwrap().contract_class().class_hash;
     let dispatcher = Dispatcher13 { class_hash };

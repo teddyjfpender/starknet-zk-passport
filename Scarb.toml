@@ -12,7 +12,7 @@ sierra-replace-ids = false
 inlining-strategy = 2
 
 [dev-dependencies]
-snforge_std = "0.53.0"
+snforge_std = "0.55.0"
 assert_macros = "2.14.0"
 
 [[target.starknet-contract]]
@@ -27,5 +27,5 @@ allow-prebuilt-plugins = ["snforge_std"]
 
 [[tool.snforge.fork]]
 name = "MAINNET"
-url = "https://api.cartridge.gg/x/starknet/mainnet"
-block_id.tag = "latest"
+url = "https://starknet-mainnet.g.alchemy.com/starknet/version/rpc/v0_10/API_KEY"
+block_id.number = "6900000"
