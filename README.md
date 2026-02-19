@@ -66,6 +66,8 @@ Every outer circuit verifies 3 **base** sub-proofs plus (N-3) **disclosure** sub
 
 The 3 base sub-proofs are always: **CSC-to-DSC** (certificate chain), **DSC-to-IDData** (document signature), **Integrity** (data hash check).
 
+> **Why does it start at 4?** Circuits `outer_count_1` through `outer_count_3` don't exist because the 3 base sub-proofs are mandatory and consume 3 of the N slots. `outer_count_3` would verify a passport is authentic but prove nothing about the holder (zero disclosure slots). `outer_count_4` is the smallest circuit that actually does something meaningful: verify a passport is authentic **and** prove at least one property about the holder.
+
 ## Generating test calldata
 
 The fixture generator creates binary proofs for all 10 outer circuits, then converts them to snforge-compatible calldata using the garaga npm WASM module:
